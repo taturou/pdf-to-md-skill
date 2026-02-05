@@ -5,9 +5,10 @@
 /.codex/history.jsonl
 /.codex/log/
 /.codex/models_cache.json
+/.codex/session_index.jsonl
 /.codex/skills/.system/
 /.codex/skills/git-commit/
-/.codex/skills/pdf-to-md/scripts/__pycache__/
 /.codex/tmp/
 /.codex/version.json
 /out/
+__pycache__
