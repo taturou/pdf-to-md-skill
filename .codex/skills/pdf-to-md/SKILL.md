@@ -23,7 +23,7 @@ description: "混在PDF(テキスト/画像/図表/グラフ)をAIが理解し�
 - 出力仕様は `$CODEX_HOME/skills/pdf-to-md/references/ai_markdown_schema.md` を基準にする
 
 ## 2) PDFを画像に変換する
-- 1ページ=1画像でPNGを作る
+- 1ページ=1画像でJPEGを作る
 - 画像化はAIの視覚入力に最適化する(150-200dpi目安)
 - pdf2image利用時はOSごとのpoppler導入が必要
 - 変換は `$CODEX_HOME/skills/pdf-to-md/scripts/pdf_to_images.py` を使う
