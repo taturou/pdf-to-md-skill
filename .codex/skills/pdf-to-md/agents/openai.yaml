@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF to Markdown"
+  short_description: "混在PDFをAI向けMarkdownへ一括変換する高精度業務用スキル設計"
+  default_prompt: "Use $pdf-to-md to convert mixed PDFs into AI-friendly Markdown in batch."
