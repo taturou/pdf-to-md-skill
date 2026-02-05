@@ -7,7 +7,6 @@
 /.codex/models_cache.json
 /.codex/session_index.jsonl
 /.codex/skills/.system/
-/.codex/skills/git-commit/
 /.codex/tmp/
 /.codex/version.json
 /out/
