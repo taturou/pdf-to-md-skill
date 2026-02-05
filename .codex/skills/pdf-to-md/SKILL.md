@@ -103,9 +103,6 @@ python3 $CODEX_HOME/skills/pdf-to-md/scripts/prepare_ai_jobs.py out/pages out/jo
 python3 $CODEX_HOME/skills/pdf-to-md/scripts/prepare_codex_runbook.py out/jobs/jobs.jsonl
 ```
 
-### 3-1-alt) 外部AIで変換する（自動化が必要な場合）
-- `jobs.jsonl` を外部APIランナーで処理する
-- APIランナーは `prompt` + 画像添付でMarkdownのみを生成し、`out/jobs/<chunk_id>.md` に保存する
 
 ### 3-2) チャンクを結合する
 - `out/jobs/chunk_*.md` を `chunk_id` の昇順で連結し、`out/<base>/<base>.md` にまとめる
