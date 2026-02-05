@@ -1,0 +1,34 @@
+name: release-pdf-to-md-skill
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Package skill
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          tar -czf dist/pdf-to-md-skill.tar.gz -C .codex/skills pdf-to-md
+          (cd .codex/skills && zip -r ../../dist/pdf-to-md-skill.zip pdf-to-md)
+          sha256sum dist/pdf-to-md-skill.tar.gz dist/pdf-to-md-skill.zip > dist/SHA256SUMS.txt
+
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          body_path: .github/release-notes.md
+          files: |
+            dist/pdf-to-md-skill.tar.gz
+            dist/pdf-to-md-skill.zip
+            dist/SHA256SUMS.txt
