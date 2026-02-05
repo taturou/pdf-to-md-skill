@@ -1,15 +1,14 @@
-# pdf-to-md skill release <VERSION>
+# pdf-to-md skill release v1.0.0
 
 ## Summary
-- <ONE_LINE_SUMMARY>
+pdf-to-md スキルの初回リリース
 
 ## Changes
-- <CHANGE_1>
-- <CHANGE_2>
+- 新規作成
 
 ## Compatibility
-- Breaking changes: <YES/NO>
-- Required minimum version: <NONE/SEMVER>
+- Breaking changes: n/a
+- Required minimum version: n/a
 
 ## Assets
 - pdf-to-md-skill.tar.gz
