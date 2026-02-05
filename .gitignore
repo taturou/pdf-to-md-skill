@@ -10,4 +10,5 @@
 /.codex/tmp/
 /.codex/version.json
 /out/
+*.pdf
 __pycache__
